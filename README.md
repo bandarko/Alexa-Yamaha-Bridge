@@ -12,7 +12,7 @@ Yamaha has officially announced the **end of support for Amazon Alexa Skills and
 
 This project provides an **independent, local workaround for Alexa power ON/OFF control** on compatible Yamaha receivers using Fauxmo and Yamaha's Extended Control API. It does **not** restore Yamaha's discontinued cloud skill or all of its features, and it is not an official Yamaha solution.
 
-Source: [Yamaha Europe – End of Support: Alexa Skills and Google Actions for MusicCast Products](https://europe.yamaha.com/) (official announcement; navigate to the MusicCast support notice).
+Source: [Yamaha Europe – End of Support: Alexa Skills and Google Actions for MusicCast Products](https://europe.yamaha.com/en/audio/home-audio/explore/musiccast/index.html#app) (official MusicCast announcement).
 
 ## How it works
 
