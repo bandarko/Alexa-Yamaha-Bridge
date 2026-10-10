@@ -6,6 +6,14 @@ This project was built and tested on a **Raspberry Pi 1** with a **Yamaha R-N803
 
 The guide below starts from a normal Raspberry Pi OS installation and includes the required packages, so you do not need to install Python or Fauxmo beforehand.
 
+## Official Yamaha announcement
+
+Yamaha has officially announced the **end of support for Amazon Alexa Skills and Google Home Actions for MusicCast products**. According to Yamaha's January 2026 update to its August 2025 announcement, discontinuation began in **March 2026** and was scheduled to be completed by **June 2026**. After that, the original integrations would no longer function.
+
+This project provides an **independent, local workaround for Alexa power ON/OFF control** on compatible Yamaha receivers using Fauxmo and Yamaha's Extended Control API. It does **not** restore Yamaha's discontinued cloud skill or all of its features, and it is not an official Yamaha solution.
+
+Source: [Yamaha Europe – End of Support: Alexa Skills and Google Actions for MusicCast Products](https://europe.yamaha.com/) (official announcement; navigate to the MusicCast support notice).
+
 ## How it works
 
 ```text
